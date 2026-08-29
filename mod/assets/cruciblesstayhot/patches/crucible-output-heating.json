@@ -1,0 +1,11 @@
+[
+  {
+    "op": "addMerge",
+    "path": "/attributesByType/crucible-*-smelted",
+    "value": {
+      "allowHeating": true
+    },
+    "file": "game:blocktypes/clay/fired/crucible.json",
+    "side": "Server"
+  }
+]

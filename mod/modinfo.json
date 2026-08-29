@@ -1,0 +1,13 @@
+{
+  "type": "content",
+  "modid": "cruciblesstayhot",
+  "name": "Crucibles Stay Hot",
+  "authors": ["Kilroy"],
+  "description": "Crucibles now stay hot in the output slot of a firepit.",
+  "version": "1.0.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": {
+    "game": ""
+  }
+}

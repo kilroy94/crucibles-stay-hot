@@ -1,0 +1,17 @@
+# Local test game data and packaged releases
+/run/
+/releases/
+*.zip
+
+# Machine-local editor settings
+/.vscode/
+
+# Machine-local Vintage Story references and generated decompilation
+/references/vsapi/
+/references/game-source/
+/references/game-binaries/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*~
